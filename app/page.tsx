@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Pet from "./components/Pet";
+import TopLinks from "./components/TopLinks";
 import { calculators } from "@/lib/calculators";
 
 export default function Home() {
@@ -10,14 +11,7 @@ export default function Home() {
           <span className="logo-face">(｡◕‿◕｡)</span>
           Kawaiiculator
         </span>
-        <a
-          className="pill-link"
-          href="https://github.com/Deepro713/kawaiiculator"
-          target="_blank"
-          rel="noreferrer"
-        >
-          ★ GitHub
-        </a>
+        <TopLinks />
       </div>
 
       <section className="hero">

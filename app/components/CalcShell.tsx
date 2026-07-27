@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Pet from "./Pet";
+import TopLinks from "./TopLinks";
 import type { Calculator } from "@/lib/calculators";
 
 export default function CalcShell({
@@ -16,9 +17,12 @@ export default function CalcShell({
           <span className="logo-face">(｡◕‿◕｡)</span>
           Kawaiiculator
         </Link>
-        <Link className="pill-link" href="/">
-          ← all friends
-        </Link>
+        <span className="top-links">
+          <Link className="pill-link" href="/">
+            ← all friends
+          </Link>
+          <TopLinks />
+        </span>
       </div>
 
       <div className="calc-wrap">
